@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Student Dashboard</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial;background:#f3f5fa;color:#273248}header{background:#29245f;color:white;padding:22px 5%}header h1{margin:0 0 5px}header p{margin:0;color:#d9d6ff}
+.layout{display:grid;grid-template-columns:210px 1fr;min-height:85vh}aside{background:#211d50;padding:22px 15px}aside a{display:block;color:#eeeaff;text-decoration:none;padding:12px;border-radius:7px;margin-bottom:6px}aside a:hover{background:#403a82}
+main{padding:26px;min-width:0}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}.stat,.panel{background:white;padding:18px;border-radius:10px;box-shadow:0 4px 14px #1b245010}.stat{border-top:4px solid #6d63cf}.stat p{margin:0;color:#68738a}.stat h2{margin:8px 0 0;color:#29245f}
+.panel{margin-top:19px;overflow-x:auto}h2{color:#29245f}table{border-collapse:collapse;width:100%;min-width:450px}th,td{border-bottom:1px solid #e4e6ef;text-align:left;padding:11px}th{background:#efeeff}
+.track{height:14px;background:#e7e7f0;border-radius:20px;overflow:hidden}.bar{height:14px;width:90%;background:#6d63cf;border-radius:20px}.notice{background:#f0efff;border-left:4px solid #6d63cf;padding:12px;margin:10px 0}
+footer{text-align:center;color:#667;padding:15px}
+@media(max-width:700px){.layout{grid-template-columns:1fr}aside{display:flex;flex-wrap:wrap;padding:9px}aside a{padding:8px;margin:3px}main{padding:15px}}
+</style></head><body>
+<header><h1>Student Academic Dashboard</h1><p>Welcome, Jashuva | B.Tech – First Year</p></header>
+<div class="layout"><aside><a href="#overview">Overview</a><a href="#details">Student Details</a><a href="#marks">Results</a><a href="#attendance">Attendance</a><a href="#timetable">Timetable</a><a href="#announcements">Announcements</a></aside>
+<main><section id="overview"><h2>Academic Overview</h2><div class="cards"><div class="stat"><p>Student</p><h2>Jashuva</h2></div><div class="stat"><p>Programme</p><h2>B.Tech</h2></div><div class="stat"><p>Year</p><h2>First</h2></div><div class="stat"><p>Sample Attendance</p><h2>90%</h2></div></div></section>
+<section class="panel" id="details"><h2>Student Details</h2><p><b>Name:</b> Jashuva</p><p><b>Branch:</b> Add your branch</p><p><b>College:</b> Add your college name</p><p><b>Roll Number:</b> Add your roll number</p><p><b>Academic Year:</b> 2026–2027 (sample)</p></section>
+<section class="panel" id="marks"><h2>Academic Results</h2><p>Example marks only. Replace with your actual results.</p><table><tr><th>Subject</th><th>Marks</th><th>Maximum</th><th>Status</th></tr><tr><td>Mathematics</td><td>85</td><td>100</td><td>Pass</td></tr><tr><td>Physics</td><td>78</td><td>100</td><td>Pass</td></tr><tr><td>Programming</td><td>90</td><td>100</td><td>Pass</td></tr><tr><td>Professional Communication</td><td>82</td><td>100</td><td>Pass</td></tr></table></section>
+<section class="panel" id="attendance"><h2>Attendance Summary</h2><p>Overall attendance – sample value: 90%</p><div class="track"><div class="bar"></div></div><p style="color:#68738a;font-size:13px">Static demonstration progress bar; it does not calculate live attendance.</p></section>
+<section class="panel" id="timetable"><h2>Weekly Timetable</h2><table><tr><th>Day</th><th>9:00–10:00</th><th>10:00–11:00</th><th>11:15–12:15</th></tr><tr><td>Monday</td><td>Mathematics</td><td>Physics</td><td>Programming</td></tr><tr><td>Tuesday</td><td>Programming</td><td>Mathematics</td><td>Communication</td></tr><tr><td>Wednesday</td><td>Physics</td><td>Programming</td><td>Mathematics</td></tr></table></section>
+<section class="panel" id="announcements"><h2>Announcements</h2><div class="notice">Check the official college portal for internal examination dates.</div><div class="notice">Submit assignments before the deadline given by your faculty.</div><div class="notice">Keep your student details and attendance records updated.</div></section>
+</main></div><footer>Student Dashboard | Sample academic information for learning purposes</footer></body></html>
